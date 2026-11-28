@@ -1,0 +1,1318 @@
+{
+  "num_classes": 23,
+  "classes": [
+    {
+      "label_idx": 0,
+      "raw_name": "Acne and Rosacea Photos",
+      "canonical_id": "Acne_and_Rosacea",
+      "display_name": "Acne Vulgaris & Rosacea",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Follicular Erythema Halo + Papulopustular Core",
+      "explanation": "Inflammatory papules, pustules, comedones, and vascular erythema with follicular prominence.",
+      "prototype_vector": [
+        0.38,
+        0.36,
+        0.37,
+        0.35,
+        0.65,
+        0.42,
+        0.55,
+        0.32
+      ]
+    },
+    {
+      "label_idx": 1,
+      "raw_name": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "canonical_id": "Actinic_Keratosis_BCC_Malignant",
+      "display_name": "Actinic Keratosis, Basal Cell Carcinoma & Malignant Lesions",
+      "triage_tier": "MALIGNANT",
+      "pigment_topology": "Arborizing Telangiectasia + Hyperkeratotic Pearly Rim",
+      "explanation": "Pearly translucent papule or hyperkeratotic erythematous plaque with characteristic arborizing telangiectasia.",
+      "prototype_vector": [
+        0.72,
+        0.69,
+        0.73,
+        0.71,
+        0.78,
+        0.42,
+        0.9,
+        0.66
+      ]
+    },
+    {
+      "label_idx": 2,
+      "raw_name": "Atopic Dermatitis Photos",
+      "canonical_id": "Atopic_Dermatitis",
+      "display_name": "Atopic Dermatitis (Chronic Eczema)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Lichenified Spongiotic Micro-Vascular Grid",
+      "explanation": "Pruritic erythematous flexural plaques with epidermal lichenification, excoriation, and dry scaly stratum corneum.",
+      "prototype_vector": [
+        0.46,
+        0.44,
+        0.47,
+        0.45,
+        0.68,
+        0.32,
+        0.69,
+        0.75
+      ]
+    },
+    {
+      "label_idx": 3,
+      "raw_name": "Bullous Disease Photos",
+      "canonical_id": "Bullous_Disease",
+      "display_name": "Bullous Pemphigoid & Blistering Dermatoses",
+      "triage_tier": "RARE",
+      "pigment_topology": "Tense Subepidermal Bulla + Clear Serous Void",
+      "explanation": "Large, tense serous or hemorrhagic blisters indicating autoimmune subepidermal blistering process.",
+      "prototype_vector": [
+        0.28,
+        0.27,
+        0.28,
+        0.26,
+        0.38,
+        0.58,
+        0.34,
+        0.62
+      ]
+    },
+    {
+      "label_idx": 4,
+      "raw_name": "Cellulitis Impetigo and other Bacterial Infections",
+      "canonical_id": "Cellulitis_Impetigo_Bacterial",
+      "display_name": "Bacterial Infections (Cellulitis & Impetigo)",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Honey-Colored Crusted Exudate + Diffuse Erythema",
+      "explanation": "Spreading warm macular erythema or characteristic golden honey-colored adherent crusts of bacterial etiology.",
+      "prototype_vector": [
+        0.55,
+        0.52,
+        0.54,
+        0.51,
+        0.76,
+        0.45,
+        0.7,
+        0.82
+      ]
+    },
+    {
+      "label_idx": 5,
+      "raw_name": "Eczema Photos",
+      "canonical_id": "Eczema",
+      "display_name": "Eczema (Spongiotic Dermatitis)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Diffuse Micro-Vascular Dots + Spongiotic Scaling",
+      "explanation": "Ill-defined erythematous patches with micro-vesiculation, scaling, and punctate superficial vascular pattern.",
+      "prototype_vector": [
+        0.48,
+        0.46,
+        0.49,
+        0.47,
+        0.72,
+        0.3,
+        0.71,
+        0.9
+      ]
+    },
+    {
+      "label_idx": 6,
+      "raw_name": "Exanthems and Drug Eruptions",
+      "canonical_id": "Exanthems_Drug_Eruptions",
+      "display_name": "Exanthematous Drug Eruptions & Viral Exanthems",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Morbilliform Confluent Maculopapular Grid",
+      "explanation": "Widespread symmetric maculopapular eruption rapidly progressing over trunk and proximal extremities.",
+      "prototype_vector": [
+        0.5,
+        0.48,
+        0.51,
+        0.49,
+        0.74,
+        0.28,
+        0.62,
+        0.85
+      ]
+    },
+    {
+      "label_idx": 7,
+      "raw_name": "Hair Loss Photos Alopecia and other Hair Diseases",
+      "canonical_id": "Hair_Loss_Alopecia",
+      "display_name": "Alopecia (Hair Loss & Scalp Diseases)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Follicular Ostia Yellow Dots + Miniaturization Ring",
+      "explanation": "Circumscribed or diffuse patches of hair loss showing empty follicular openings, exclamation point hairs, or miniaturization.",
+      "prototype_vector": [
+        0.22,
+        0.21,
+        0.22,
+        0.2,
+        0.25,
+        0.4,
+        0.45,
+        0.35
+      ]
+    },
+    {
+      "label_idx": 8,
+      "raw_name": "Herpes HPV and other STDs Photos",
+      "canonical_id": "Herpes_HPV_STDs",
+      "display_name": "Herpes Simplex / Zoster & Viral Lesions",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Grouped Umbilicated Vesicles on Erythematous Base",
+      "explanation": "Clustered polycyclic vesicles with central umbilication on an erythematous base, characteristic of viral herpes.",
+      "prototype_vector": [
+        0.42,
+        0.4,
+        0.43,
+        0.41,
+        0.65,
+        0.5,
+        0.6,
+        0.55
+      ]
+    },
+    {
+      "label_idx": 9,
+      "raw_name": "Light Diseases and Disorders of Pigmentation",
+      "canonical_id": "Pigmentation_Disorders",
+      "display_name": "Pigmentation Disorders (Vitiligo & Melasma)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Amelanotic Melanin Void / Reticular Hyperpigmentation",
+      "explanation": "Well-demarcated amelanotic depigmentation (vitiligo) or patchy facial macular hyperpigmentation (melasma).",
+      "prototype_vector": [
+        0.18,
+        0.17,
+        0.18,
+        0.17,
+        0.1,
+        0.85,
+        0.22,
+        0.8
+      ]
+    },
+    {
+      "label_idx": 10,
+      "raw_name": "Lupus and other Connective Tissue diseases",
+      "canonical_id": "Lupus_Connective_Tissue",
+      "display_name": "Cutaneous Lupus & Connective Tissue Diseases",
+      "triage_tier": "RARE",
+      "pigment_topology": "Malar Butterfly Erythema + Follicular Keratotic Plugs",
+      "explanation": "Indurated erythematous discoid plaques with follicular plugging, or confluent malar facial erythema sparing nasolabial folds.",
+      "prototype_vector": [
+        0.58,
+        0.55,
+        0.59,
+        0.56,
+        0.7,
+        0.35,
+        0.78,
+        0.7
+      ]
+    },
+    {
+      "label_idx": 11,
+      "raw_name": "Melanoma Skin Cancer Nevi and Moles",
+      "canonical_id": "Melanoma_Nevi_Moles",
+      "display_name": "Melanoma Skin Cancer, Dysplastic Nevi & Moles",
+      "triage_tier": "MALIGNANT",
+      "pigment_topology": "Atypical Asymmetric Pseudopods + Blue-White Veil",
+      "explanation": "Asymmetric multi-component pigment network with irregular peripheral streaks, pseudopods, and blue-white veil requiring urgent excision.",
+      "prototype_vector": [
+        0.89,
+        0.82,
+        0.91,
+        0.85,
+        0.68,
+        0.18,
+        0.94,
+        0.86
+      ]
+    },
+    {
+      "label_idx": 12,
+      "raw_name": "Nail Fungus and other Nail Disease",
+      "canonical_id": "Nail_Fungus_Disease",
+      "display_name": "Nail Fungus (Onychomycosis) & Nail Disorders",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Subungual Hyperkeratosis + Longitudinal Spikes",
+      "explanation": "Thickened, friable, yellowish-brown nail plate with subungual hyperkeratosis and jagged proximal spikes.",
+      "prototype_vector": [
+        0.35,
+        0.34,
+        0.36,
+        0.33,
+        0.4,
+        0.62,
+        0.75,
+        0.6
+      ]
+    },
+    {
+      "label_idx": 13,
+      "raw_name": "Poison Ivy Photos and other Contact Dermatitis",
+      "canonical_id": "Poison_Ivy_Contact_Dermatitis",
+      "display_name": "Contact Dermatitis & Poison Ivy (Urushiol)",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Linear Streaked Vesicles + Edematous Erythema",
+      "explanation": "Geometric or linear arrays of micro-vesicles and intense pruritic erythema caused by contact allergens.",
+      "prototype_vector": [
+        0.49,
+        0.47,
+        0.5,
+        0.48,
+        0.75,
+        0.34,
+        0.68,
+        0.78
+      ]
+    },
+    {
+      "label_idx": 14,
+      "raw_name": "Psoriasis pictures Lichen Planus and related diseases",
+      "canonical_id": "Psoriasis_Lichen_Planus",
+      "display_name": "Psoriasis Vulgaris & Lichen Planus",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Uniform Regular Red Dots + Silvery Micaceous Scale",
+      "explanation": "Sharply demarcated salmon-pink plaques covered with coarse silvery-white micaceous scales (Auspitz sign positive) or violaceous Wickham striae.",
+      "prototype_vector": [
+        0.62,
+        0.59,
+        0.63,
+        0.6,
+        0.78,
+        0.38,
+        0.86,
+        0.72
+      ]
+    },
+    {
+      "label_idx": 15,
+      "raw_name": "Scabies Lyme Disease and other Infestations and Bites",
+      "canonical_id": "Scabies_Bites_Infestations",
+      "display_name": "Scabies, Lyme Disease & Insect Infestations",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Curvilinear S-Burrows + Central Punctum Halo",
+      "explanation": "Serpiginous burrows in interdigital web spaces with delta-wing jet sign (scabies) or expanding annular bull's-eye erythema (Lyme).",
+      "prototype_vector": [
+        0.4,
+        0.38,
+        0.41,
+        0.39,
+        0.6,
+        0.4,
+        0.58,
+        0.65
+      ]
+    },
+    {
+      "label_idx": 16,
+      "raw_name": "Seborrheic Keratoses and other Benign Tumors",
+      "canonical_id": "Seborrheic_Keratoses_Benign",
+      "display_name": "Seborrheic Keratosis & Benign Keratoses (BKL)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Cerebriform Ridges + Milia-Like Keratin Cysts",
+      "explanation": "Warty, 'stuck-on' verrucous plaques with crypt-like comedo openings and bright milia-like keratin cysts.",
+      "prototype_vector": [
+        0.58,
+        0.56,
+        0.6,
+        0.57,
+        0.32,
+        0.65,
+        0.82,
+        0.5
+      ]
+    },
+    {
+      "label_idx": 17,
+      "raw_name": "Systemic Disease",
+      "canonical_id": "Systemic_Disease_Skin",
+      "display_name": "Cutaneous Manifestations of Systemic Disease",
+      "triage_tier": "RARE",
+      "pigment_topology": "Necrobiotic / Xanthomatous Lipid Infiltration Network",
+      "explanation": "Cutaneous plaques reflecting systemic autoimmune, metabolic, or vascular pathology (e.g. necrobiosis lipoidica, eruptive xanthomas).",
+      "prototype_vector": [
+        0.52,
+        0.5,
+        0.53,
+        0.51,
+        0.55,
+        0.48,
+        0.68,
+        0.64
+      ]
+    },
+    {
+      "label_idx": 18,
+      "raw_name": "Tinea Ringworm Candidiasis and other Fungal Infections",
+      "canonical_id": "Tinea_Fungal_Infections",
+      "display_name": "Tinea Ringworm & Superficial Fungal Mycoses",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Centrifugal Annular Scale + Active Inflammatory Border",
+      "explanation": "Annular erythematous plaques with central clearing and an elevated, scaly advancing active edge.",
+      "prototype_vector": [
+        0.45,
+        0.43,
+        0.46,
+        0.44,
+        0.64,
+        0.45,
+        0.65,
+        0.78
+      ]
+    },
+    {
+      "label_idx": 19,
+      "raw_name": "Urticaria Hives",
+      "canonical_id": "Urticaria_Hives",
+      "display_name": "Urticaria (Wheals & Allergic Hives)",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Transient Edematous Wheal + Dermal Vascular Blush",
+      "explanation": "Evanescent, blanchable, erythematous edematous plaques with central pallor that resolve within 24 hours without scarring.",
+      "prototype_vector": [
+        0.44,
+        0.42,
+        0.45,
+        0.43,
+        0.82,
+        0.26,
+        0.52,
+        0.88
+      ]
+    },
+    {
+      "label_idx": 20,
+      "raw_name": "Vascular Tumors",
+      "canonical_id": "Vascular_Tumors",
+      "display_name": "Vascular Tumors & Hemangiomas (VASC)",
+      "triage_tier": "RARE",
+      "pigment_topology": "Red-Purple Lacunae Cluster + Fibrous Septa",
+      "explanation": "Confluent round or oval red, purple, or blue-black vascular lacunae divided by delicate fibrous septa.",
+      "prototype_vector": [
+        0.52,
+        0.5,
+        0.53,
+        0.51,
+        0.88,
+        0.25,
+        0.79,
+        0.42
+      ]
+    },
+    {
+      "label_idx": 21,
+      "raw_name": "Vasculitis Photos",
+      "canonical_id": "Vasculitis",
+      "display_name": "Cutaneous Leukocytoclastic Vasculitis",
+      "triage_tier": "RARE",
+      "pigment_topology": "Palpable Non-Blanching Purpura + Hemorrhagic Micro-Dots",
+      "explanation": "Non-blanching palpable erythematous-purpuric macules and papules coalescing symmetrically on dependent lower extremities.",
+      "prototype_vector": [
+        0.65,
+        0.62,
+        0.66,
+        0.63,
+        0.84,
+        0.3,
+        0.82,
+        0.68
+      ]
+    },
+    {
+      "label_idx": 22,
+      "raw_name": "Warts Molluscum and other Viral Infections",
+      "canonical_id": "Warts_Viral_Infections",
+      "display_name": "Warts (Verruca), Molluscum & Viral Infections",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Verrucous Papillomatosis + Thrombosed Capillary Loops",
+      "explanation": "Hyperkeratotic exophytic papules containing characteristic pinpoint black dots (thrombosed capillary loops) or umbilicated pearly papules.",
+      "prototype_vector": [
+        0.38,
+        0.36,
+        0.39,
+        0.37,
+        0.35,
+        0.55,
+        0.8,
+        0.48
+      ]
+    }
+  ],
+  "class_map": {
+    "Acne and Rosacea Photos": {
+      "label_idx": 0,
+      "raw_name": "Acne and Rosacea Photos",
+      "canonical_id": "Acne_and_Rosacea",
+      "display_name": "Acne Vulgaris & Rosacea",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Follicular Erythema Halo + Papulopustular Core",
+      "explanation": "Inflammatory papules, pustules, comedones, and vascular erythema with follicular prominence.",
+      "prototype_vector": [
+        0.38,
+        0.36,
+        0.37,
+        0.35,
+        0.65,
+        0.42,
+        0.55,
+        0.32
+      ]
+    },
+    "Acne_and_Rosacea": {
+      "label_idx": 0,
+      "raw_name": "Acne and Rosacea Photos",
+      "canonical_id": "Acne_and_Rosacea",
+      "display_name": "Acne Vulgaris & Rosacea",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Follicular Erythema Halo + Papulopustular Core",
+      "explanation": "Inflammatory papules, pustules, comedones, and vascular erythema with follicular prominence.",
+      "prototype_vector": [
+        0.38,
+        0.36,
+        0.37,
+        0.35,
+        0.65,
+        0.42,
+        0.55,
+        0.32
+      ]
+    },
+    "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": {
+      "label_idx": 1,
+      "raw_name": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "canonical_id": "Actinic_Keratosis_BCC_Malignant",
+      "display_name": "Actinic Keratosis, Basal Cell Carcinoma & Malignant Lesions",
+      "triage_tier": "MALIGNANT",
+      "pigment_topology": "Arborizing Telangiectasia + Hyperkeratotic Pearly Rim",
+      "explanation": "Pearly translucent papule or hyperkeratotic erythematous plaque with characteristic arborizing telangiectasia.",
+      "prototype_vector": [
+        0.72,
+        0.69,
+        0.73,
+        0.71,
+        0.78,
+        0.42,
+        0.9,
+        0.66
+      ]
+    },
+    "Actinic_Keratosis_BCC_Malignant": {
+      "label_idx": 1,
+      "raw_name": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "canonical_id": "Actinic_Keratosis_BCC_Malignant",
+      "display_name": "Actinic Keratosis, Basal Cell Carcinoma & Malignant Lesions",
+      "triage_tier": "MALIGNANT",
+      "pigment_topology": "Arborizing Telangiectasia + Hyperkeratotic Pearly Rim",
+      "explanation": "Pearly translucent papule or hyperkeratotic erythematous plaque with characteristic arborizing telangiectasia.",
+      "prototype_vector": [
+        0.72,
+        0.69,
+        0.73,
+        0.71,
+        0.78,
+        0.42,
+        0.9,
+        0.66
+      ]
+    },
+    "Atopic Dermatitis Photos": {
+      "label_idx": 2,
+      "raw_name": "Atopic Dermatitis Photos",
+      "canonical_id": "Atopic_Dermatitis",
+      "display_name": "Atopic Dermatitis (Chronic Eczema)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Lichenified Spongiotic Micro-Vascular Grid",
+      "explanation": "Pruritic erythematous flexural plaques with epidermal lichenification, excoriation, and dry scaly stratum corneum.",
+      "prototype_vector": [
+        0.46,
+        0.44,
+        0.47,
+        0.45,
+        0.68,
+        0.32,
+        0.69,
+        0.75
+      ]
+    },
+    "Atopic_Dermatitis": {
+      "label_idx": 2,
+      "raw_name": "Atopic Dermatitis Photos",
+      "canonical_id": "Atopic_Dermatitis",
+      "display_name": "Atopic Dermatitis (Chronic Eczema)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Lichenified Spongiotic Micro-Vascular Grid",
+      "explanation": "Pruritic erythematous flexural plaques with epidermal lichenification, excoriation, and dry scaly stratum corneum.",
+      "prototype_vector": [
+        0.46,
+        0.44,
+        0.47,
+        0.45,
+        0.68,
+        0.32,
+        0.69,
+        0.75
+      ]
+    },
+    "Bullous Disease Photos": {
+      "label_idx": 3,
+      "raw_name": "Bullous Disease Photos",
+      "canonical_id": "Bullous_Disease",
+      "display_name": "Bullous Pemphigoid & Blistering Dermatoses",
+      "triage_tier": "RARE",
+      "pigment_topology": "Tense Subepidermal Bulla + Clear Serous Void",
+      "explanation": "Large, tense serous or hemorrhagic blisters indicating autoimmune subepidermal blistering process.",
+      "prototype_vector": [
+        0.28,
+        0.27,
+        0.28,
+        0.26,
+        0.38,
+        0.58,
+        0.34,
+        0.62
+      ]
+    },
+    "Bullous_Disease": {
+      "label_idx": 3,
+      "raw_name": "Bullous Disease Photos",
+      "canonical_id": "Bullous_Disease",
+      "display_name": "Bullous Pemphigoid & Blistering Dermatoses",
+      "triage_tier": "RARE",
+      "pigment_topology": "Tense Subepidermal Bulla + Clear Serous Void",
+      "explanation": "Large, tense serous or hemorrhagic blisters indicating autoimmune subepidermal blistering process.",
+      "prototype_vector": [
+        0.28,
+        0.27,
+        0.28,
+        0.26,
+        0.38,
+        0.58,
+        0.34,
+        0.62
+      ]
+    },
+    "Cellulitis Impetigo and other Bacterial Infections": {
+      "label_idx": 4,
+      "raw_name": "Cellulitis Impetigo and other Bacterial Infections",
+      "canonical_id": "Cellulitis_Impetigo_Bacterial",
+      "display_name": "Bacterial Infections (Cellulitis & Impetigo)",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Honey-Colored Crusted Exudate + Diffuse Erythema",
+      "explanation": "Spreading warm macular erythema or characteristic golden honey-colored adherent crusts of bacterial etiology.",
+      "prototype_vector": [
+        0.55,
+        0.52,
+        0.54,
+        0.51,
+        0.76,
+        0.45,
+        0.7,
+        0.82
+      ]
+    },
+    "Cellulitis_Impetigo_Bacterial": {
+      "label_idx": 4,
+      "raw_name": "Cellulitis Impetigo and other Bacterial Infections",
+      "canonical_id": "Cellulitis_Impetigo_Bacterial",
+      "display_name": "Bacterial Infections (Cellulitis & Impetigo)",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Honey-Colored Crusted Exudate + Diffuse Erythema",
+      "explanation": "Spreading warm macular erythema or characteristic golden honey-colored adherent crusts of bacterial etiology.",
+      "prototype_vector": [
+        0.55,
+        0.52,
+        0.54,
+        0.51,
+        0.76,
+        0.45,
+        0.7,
+        0.82
+      ]
+    },
+    "Eczema Photos": {
+      "label_idx": 5,
+      "raw_name": "Eczema Photos",
+      "canonical_id": "Eczema",
+      "display_name": "Eczema (Spongiotic Dermatitis)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Diffuse Micro-Vascular Dots + Spongiotic Scaling",
+      "explanation": "Ill-defined erythematous patches with micro-vesiculation, scaling, and punctate superficial vascular pattern.",
+      "prototype_vector": [
+        0.48,
+        0.46,
+        0.49,
+        0.47,
+        0.72,
+        0.3,
+        0.71,
+        0.9
+      ]
+    },
+    "Eczema": {
+      "label_idx": 5,
+      "raw_name": "Eczema Photos",
+      "canonical_id": "Eczema",
+      "display_name": "Eczema (Spongiotic Dermatitis)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Diffuse Micro-Vascular Dots + Spongiotic Scaling",
+      "explanation": "Ill-defined erythematous patches with micro-vesiculation, scaling, and punctate superficial vascular pattern.",
+      "prototype_vector": [
+        0.48,
+        0.46,
+        0.49,
+        0.47,
+        0.72,
+        0.3,
+        0.71,
+        0.9
+      ]
+    },
+    "Exanthems and Drug Eruptions": {
+      "label_idx": 6,
+      "raw_name": "Exanthems and Drug Eruptions",
+      "canonical_id": "Exanthems_Drug_Eruptions",
+      "display_name": "Exanthematous Drug Eruptions & Viral Exanthems",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Morbilliform Confluent Maculopapular Grid",
+      "explanation": "Widespread symmetric maculopapular eruption rapidly progressing over trunk and proximal extremities.",
+      "prototype_vector": [
+        0.5,
+        0.48,
+        0.51,
+        0.49,
+        0.74,
+        0.28,
+        0.62,
+        0.85
+      ]
+    },
+    "Exanthems_Drug_Eruptions": {
+      "label_idx": 6,
+      "raw_name": "Exanthems and Drug Eruptions",
+      "canonical_id": "Exanthems_Drug_Eruptions",
+      "display_name": "Exanthematous Drug Eruptions & Viral Exanthems",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Morbilliform Confluent Maculopapular Grid",
+      "explanation": "Widespread symmetric maculopapular eruption rapidly progressing over trunk and proximal extremities.",
+      "prototype_vector": [
+        0.5,
+        0.48,
+        0.51,
+        0.49,
+        0.74,
+        0.28,
+        0.62,
+        0.85
+      ]
+    },
+    "Hair Loss Photos Alopecia and other Hair Diseases": {
+      "label_idx": 7,
+      "raw_name": "Hair Loss Photos Alopecia and other Hair Diseases",
+      "canonical_id": "Hair_Loss_Alopecia",
+      "display_name": "Alopecia (Hair Loss & Scalp Diseases)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Follicular Ostia Yellow Dots + Miniaturization Ring",
+      "explanation": "Circumscribed or diffuse patches of hair loss showing empty follicular openings, exclamation point hairs, or miniaturization.",
+      "prototype_vector": [
+        0.22,
+        0.21,
+        0.22,
+        0.2,
+        0.25,
+        0.4,
+        0.45,
+        0.35
+      ]
+    },
+    "Hair_Loss_Alopecia": {
+      "label_idx": 7,
+      "raw_name": "Hair Loss Photos Alopecia and other Hair Diseases",
+      "canonical_id": "Hair_Loss_Alopecia",
+      "display_name": "Alopecia (Hair Loss & Scalp Diseases)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Follicular Ostia Yellow Dots + Miniaturization Ring",
+      "explanation": "Circumscribed or diffuse patches of hair loss showing empty follicular openings, exclamation point hairs, or miniaturization.",
+      "prototype_vector": [
+        0.22,
+        0.21,
+        0.22,
+        0.2,
+        0.25,
+        0.4,
+        0.45,
+        0.35
+      ]
+    },
+    "Herpes HPV and other STDs Photos": {
+      "label_idx": 8,
+      "raw_name": "Herpes HPV and other STDs Photos",
+      "canonical_id": "Herpes_HPV_STDs",
+      "display_name": "Herpes Simplex / Zoster & Viral Lesions",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Grouped Umbilicated Vesicles on Erythematous Base",
+      "explanation": "Clustered polycyclic vesicles with central umbilication on an erythematous base, characteristic of viral herpes.",
+      "prototype_vector": [
+        0.42,
+        0.4,
+        0.43,
+        0.41,
+        0.65,
+        0.5,
+        0.6,
+        0.55
+      ]
+    },
+    "Herpes_HPV_STDs": {
+      "label_idx": 8,
+      "raw_name": "Herpes HPV and other STDs Photos",
+      "canonical_id": "Herpes_HPV_STDs",
+      "display_name": "Herpes Simplex / Zoster & Viral Lesions",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Grouped Umbilicated Vesicles on Erythematous Base",
+      "explanation": "Clustered polycyclic vesicles with central umbilication on an erythematous base, characteristic of viral herpes.",
+      "prototype_vector": [
+        0.42,
+        0.4,
+        0.43,
+        0.41,
+        0.65,
+        0.5,
+        0.6,
+        0.55
+      ]
+    },
+    "Light Diseases and Disorders of Pigmentation": {
+      "label_idx": 9,
+      "raw_name": "Light Diseases and Disorders of Pigmentation",
+      "canonical_id": "Pigmentation_Disorders",
+      "display_name": "Pigmentation Disorders (Vitiligo & Melasma)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Amelanotic Melanin Void / Reticular Hyperpigmentation",
+      "explanation": "Well-demarcated amelanotic depigmentation (vitiligo) or patchy facial macular hyperpigmentation (melasma).",
+      "prototype_vector": [
+        0.18,
+        0.17,
+        0.18,
+        0.17,
+        0.1,
+        0.85,
+        0.22,
+        0.8
+      ]
+    },
+    "Pigmentation_Disorders": {
+      "label_idx": 9,
+      "raw_name": "Light Diseases and Disorders of Pigmentation",
+      "canonical_id": "Pigmentation_Disorders",
+      "display_name": "Pigmentation Disorders (Vitiligo & Melasma)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Amelanotic Melanin Void / Reticular Hyperpigmentation",
+      "explanation": "Well-demarcated amelanotic depigmentation (vitiligo) or patchy facial macular hyperpigmentation (melasma).",
+      "prototype_vector": [
+        0.18,
+        0.17,
+        0.18,
+        0.17,
+        0.1,
+        0.85,
+        0.22,
+        0.8
+      ]
+    },
+    "Lupus and other Connective Tissue diseases": {
+      "label_idx": 10,
+      "raw_name": "Lupus and other Connective Tissue diseases",
+      "canonical_id": "Lupus_Connective_Tissue",
+      "display_name": "Cutaneous Lupus & Connective Tissue Diseases",
+      "triage_tier": "RARE",
+      "pigment_topology": "Malar Butterfly Erythema + Follicular Keratotic Plugs",
+      "explanation": "Indurated erythematous discoid plaques with follicular plugging, or confluent malar facial erythema sparing nasolabial folds.",
+      "prototype_vector": [
+        0.58,
+        0.55,
+        0.59,
+        0.56,
+        0.7,
+        0.35,
+        0.78,
+        0.7
+      ]
+    },
+    "Lupus_Connective_Tissue": {
+      "label_idx": 10,
+      "raw_name": "Lupus and other Connective Tissue diseases",
+      "canonical_id": "Lupus_Connective_Tissue",
+      "display_name": "Cutaneous Lupus & Connective Tissue Diseases",
+      "triage_tier": "RARE",
+      "pigment_topology": "Malar Butterfly Erythema + Follicular Keratotic Plugs",
+      "explanation": "Indurated erythematous discoid plaques with follicular plugging, or confluent malar facial erythema sparing nasolabial folds.",
+      "prototype_vector": [
+        0.58,
+        0.55,
+        0.59,
+        0.56,
+        0.7,
+        0.35,
+        0.78,
+        0.7
+      ]
+    },
+    "Melanoma Skin Cancer Nevi and Moles": {
+      "label_idx": 11,
+      "raw_name": "Melanoma Skin Cancer Nevi and Moles",
+      "canonical_id": "Melanoma_Nevi_Moles",
+      "display_name": "Melanoma Skin Cancer, Dysplastic Nevi & Moles",
+      "triage_tier": "MALIGNANT",
+      "pigment_topology": "Atypical Asymmetric Pseudopods + Blue-White Veil",
+      "explanation": "Asymmetric multi-component pigment network with irregular peripheral streaks, pseudopods, and blue-white veil requiring urgent excision.",
+      "prototype_vector": [
+        0.89,
+        0.82,
+        0.91,
+        0.85,
+        0.68,
+        0.18,
+        0.94,
+        0.86
+      ]
+    },
+    "Melanoma_Nevi_Moles": {
+      "label_idx": 11,
+      "raw_name": "Melanoma Skin Cancer Nevi and Moles",
+      "canonical_id": "Melanoma_Nevi_Moles",
+      "display_name": "Melanoma Skin Cancer, Dysplastic Nevi & Moles",
+      "triage_tier": "MALIGNANT",
+      "pigment_topology": "Atypical Asymmetric Pseudopods + Blue-White Veil",
+      "explanation": "Asymmetric multi-component pigment network with irregular peripheral streaks, pseudopods, and blue-white veil requiring urgent excision.",
+      "prototype_vector": [
+        0.89,
+        0.82,
+        0.91,
+        0.85,
+        0.68,
+        0.18,
+        0.94,
+        0.86
+      ]
+    },
+    "Nail Fungus and other Nail Disease": {
+      "label_idx": 12,
+      "raw_name": "Nail Fungus and other Nail Disease",
+      "canonical_id": "Nail_Fungus_Disease",
+      "display_name": "Nail Fungus (Onychomycosis) & Nail Disorders",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Subungual Hyperkeratosis + Longitudinal Spikes",
+      "explanation": "Thickened, friable, yellowish-brown nail plate with subungual hyperkeratosis and jagged proximal spikes.",
+      "prototype_vector": [
+        0.35,
+        0.34,
+        0.36,
+        0.33,
+        0.4,
+        0.62,
+        0.75,
+        0.6
+      ]
+    },
+    "Nail_Fungus_Disease": {
+      "label_idx": 12,
+      "raw_name": "Nail Fungus and other Nail Disease",
+      "canonical_id": "Nail_Fungus_Disease",
+      "display_name": "Nail Fungus (Onychomycosis) & Nail Disorders",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Subungual Hyperkeratosis + Longitudinal Spikes",
+      "explanation": "Thickened, friable, yellowish-brown nail plate with subungual hyperkeratosis and jagged proximal spikes.",
+      "prototype_vector": [
+        0.35,
+        0.34,
+        0.36,
+        0.33,
+        0.4,
+        0.62,
+        0.75,
+        0.6
+      ]
+    },
+    "Poison Ivy Photos and other Contact Dermatitis": {
+      "label_idx": 13,
+      "raw_name": "Poison Ivy Photos and other Contact Dermatitis",
+      "canonical_id": "Poison_Ivy_Contact_Dermatitis",
+      "display_name": "Contact Dermatitis & Poison Ivy (Urushiol)",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Linear Streaked Vesicles + Edematous Erythema",
+      "explanation": "Geometric or linear arrays of micro-vesicles and intense pruritic erythema caused by contact allergens.",
+      "prototype_vector": [
+        0.49,
+        0.47,
+        0.5,
+        0.48,
+        0.75,
+        0.34,
+        0.68,
+        0.78
+      ]
+    },
+    "Poison_Ivy_Contact_Dermatitis": {
+      "label_idx": 13,
+      "raw_name": "Poison Ivy Photos and other Contact Dermatitis",
+      "canonical_id": "Poison_Ivy_Contact_Dermatitis",
+      "display_name": "Contact Dermatitis & Poison Ivy (Urushiol)",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Linear Streaked Vesicles + Edematous Erythema",
+      "explanation": "Geometric or linear arrays of micro-vesicles and intense pruritic erythema caused by contact allergens.",
+      "prototype_vector": [
+        0.49,
+        0.47,
+        0.5,
+        0.48,
+        0.75,
+        0.34,
+        0.68,
+        0.78
+      ]
+    },
+    "Psoriasis pictures Lichen Planus and related diseases": {
+      "label_idx": 14,
+      "raw_name": "Psoriasis pictures Lichen Planus and related diseases",
+      "canonical_id": "Psoriasis_Lichen_Planus",
+      "display_name": "Psoriasis Vulgaris & Lichen Planus",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Uniform Regular Red Dots + Silvery Micaceous Scale",
+      "explanation": "Sharply demarcated salmon-pink plaques covered with coarse silvery-white micaceous scales (Auspitz sign positive) or violaceous Wickham striae.",
+      "prototype_vector": [
+        0.62,
+        0.59,
+        0.63,
+        0.6,
+        0.78,
+        0.38,
+        0.86,
+        0.72
+      ]
+    },
+    "Psoriasis_Lichen_Planus": {
+      "label_idx": 14,
+      "raw_name": "Psoriasis pictures Lichen Planus and related diseases",
+      "canonical_id": "Psoriasis_Lichen_Planus",
+      "display_name": "Psoriasis Vulgaris & Lichen Planus",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Uniform Regular Red Dots + Silvery Micaceous Scale",
+      "explanation": "Sharply demarcated salmon-pink plaques covered with coarse silvery-white micaceous scales (Auspitz sign positive) or violaceous Wickham striae.",
+      "prototype_vector": [
+        0.62,
+        0.59,
+        0.63,
+        0.6,
+        0.78,
+        0.38,
+        0.86,
+        0.72
+      ]
+    },
+    "Scabies Lyme Disease and other Infestations and Bites": {
+      "label_idx": 15,
+      "raw_name": "Scabies Lyme Disease and other Infestations and Bites",
+      "canonical_id": "Scabies_Bites_Infestations",
+      "display_name": "Scabies, Lyme Disease & Insect Infestations",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Curvilinear S-Burrows + Central Punctum Halo",
+      "explanation": "Serpiginous burrows in interdigital web spaces with delta-wing jet sign (scabies) or expanding annular bull's-eye erythema (Lyme).",
+      "prototype_vector": [
+        0.4,
+        0.38,
+        0.41,
+        0.39,
+        0.6,
+        0.4,
+        0.58,
+        0.65
+      ]
+    },
+    "Scabies_Bites_Infestations": {
+      "label_idx": 15,
+      "raw_name": "Scabies Lyme Disease and other Infestations and Bites",
+      "canonical_id": "Scabies_Bites_Infestations",
+      "display_name": "Scabies, Lyme Disease & Insect Infestations",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Curvilinear S-Burrows + Central Punctum Halo",
+      "explanation": "Serpiginous burrows in interdigital web spaces with delta-wing jet sign (scabies) or expanding annular bull's-eye erythema (Lyme).",
+      "prototype_vector": [
+        0.4,
+        0.38,
+        0.41,
+        0.39,
+        0.6,
+        0.4,
+        0.58,
+        0.65
+      ]
+    },
+    "Seborrheic Keratoses and other Benign Tumors": {
+      "label_idx": 16,
+      "raw_name": "Seborrheic Keratoses and other Benign Tumors",
+      "canonical_id": "Seborrheic_Keratoses_Benign",
+      "display_name": "Seborrheic Keratosis & Benign Keratoses (BKL)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Cerebriform Ridges + Milia-Like Keratin Cysts",
+      "explanation": "Warty, 'stuck-on' verrucous plaques with crypt-like comedo openings and bright milia-like keratin cysts.",
+      "prototype_vector": [
+        0.58,
+        0.56,
+        0.6,
+        0.57,
+        0.32,
+        0.65,
+        0.82,
+        0.5
+      ]
+    },
+    "Seborrheic_Keratoses_Benign": {
+      "label_idx": 16,
+      "raw_name": "Seborrheic Keratoses and other Benign Tumors",
+      "canonical_id": "Seborrheic_Keratoses_Benign",
+      "display_name": "Seborrheic Keratosis & Benign Keratoses (BKL)",
+      "triage_tier": "COMMON",
+      "pigment_topology": "Cerebriform Ridges + Milia-Like Keratin Cysts",
+      "explanation": "Warty, 'stuck-on' verrucous plaques with crypt-like comedo openings and bright milia-like keratin cysts.",
+      "prototype_vector": [
+        0.58,
+        0.56,
+        0.6,
+        0.57,
+        0.32,
+        0.65,
+        0.82,
+        0.5
+      ]
+    },
+    "Systemic Disease": {
+      "label_idx": 17,
+      "raw_name": "Systemic Disease",
+      "canonical_id": "Systemic_Disease_Skin",
+      "display_name": "Cutaneous Manifestations of Systemic Disease",
+      "triage_tier": "RARE",
+      "pigment_topology": "Necrobiotic / Xanthomatous Lipid Infiltration Network",
+      "explanation": "Cutaneous plaques reflecting systemic autoimmune, metabolic, or vascular pathology (e.g. necrobiosis lipoidica, eruptive xanthomas).",
+      "prototype_vector": [
+        0.52,
+        0.5,
+        0.53,
+        0.51,
+        0.55,
+        0.48,
+        0.68,
+        0.64
+      ]
+    },
+    "Systemic_Disease_Skin": {
+      "label_idx": 17,
+      "raw_name": "Systemic Disease",
+      "canonical_id": "Systemic_Disease_Skin",
+      "display_name": "Cutaneous Manifestations of Systemic Disease",
+      "triage_tier": "RARE",
+      "pigment_topology": "Necrobiotic / Xanthomatous Lipid Infiltration Network",
+      "explanation": "Cutaneous plaques reflecting systemic autoimmune, metabolic, or vascular pathology (e.g. necrobiosis lipoidica, eruptive xanthomas).",
+      "prototype_vector": [
+        0.52,
+        0.5,
+        0.53,
+        0.51,
+        0.55,
+        0.48,
+        0.68,
+        0.64
+      ]
+    },
+    "Tinea Ringworm Candidiasis and other Fungal Infections": {
+      "label_idx": 18,
+      "raw_name": "Tinea Ringworm Candidiasis and other Fungal Infections",
+      "canonical_id": "Tinea_Fungal_Infections",
+      "display_name": "Tinea Ringworm & Superficial Fungal Mycoses",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Centrifugal Annular Scale + Active Inflammatory Border",
+      "explanation": "Annular erythematous plaques with central clearing and an elevated, scaly advancing active edge.",
+      "prototype_vector": [
+        0.45,
+        0.43,
+        0.46,
+        0.44,
+        0.64,
+        0.45,
+        0.65,
+        0.78
+      ]
+    },
+    "Tinea_Fungal_Infections": {
+      "label_idx": 18,
+      "raw_name": "Tinea Ringworm Candidiasis and other Fungal Infections",
+      "canonical_id": "Tinea_Fungal_Infections",
+      "display_name": "Tinea Ringworm & Superficial Fungal Mycoses",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Centrifugal Annular Scale + Active Inflammatory Border",
+      "explanation": "Annular erythematous plaques with central clearing and an elevated, scaly advancing active edge.",
+      "prototype_vector": [
+        0.45,
+        0.43,
+        0.46,
+        0.44,
+        0.64,
+        0.45,
+        0.65,
+        0.78
+      ]
+    },
+    "Urticaria Hives": {
+      "label_idx": 19,
+      "raw_name": "Urticaria Hives",
+      "canonical_id": "Urticaria_Hives",
+      "display_name": "Urticaria (Wheals & Allergic Hives)",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Transient Edematous Wheal + Dermal Vascular Blush",
+      "explanation": "Evanescent, blanchable, erythematous edematous plaques with central pallor that resolve within 24 hours without scarring.",
+      "prototype_vector": [
+        0.44,
+        0.42,
+        0.45,
+        0.43,
+        0.82,
+        0.26,
+        0.52,
+        0.88
+      ]
+    },
+    "Urticaria_Hives": {
+      "label_idx": 19,
+      "raw_name": "Urticaria Hives",
+      "canonical_id": "Urticaria_Hives",
+      "display_name": "Urticaria (Wheals & Allergic Hives)",
+      "triage_tier": "INFLAMMATORY",
+      "pigment_topology": "Transient Edematous Wheal + Dermal Vascular Blush",
+      "explanation": "Evanescent, blanchable, erythematous edematous plaques with central pallor that resolve within 24 hours without scarring.",
+      "prototype_vector": [
+        0.44,
+        0.42,
+        0.45,
+        0.43,
+        0.82,
+        0.26,
+        0.52,
+        0.88
+      ]
+    },
+    "Vascular Tumors": {
+      "label_idx": 20,
+      "raw_name": "Vascular Tumors",
+      "canonical_id": "Vascular_Tumors",
+      "display_name": "Vascular Tumors & Hemangiomas (VASC)",
+      "triage_tier": "RARE",
+      "pigment_topology": "Red-Purple Lacunae Cluster + Fibrous Septa",
+      "explanation": "Confluent round or oval red, purple, or blue-black vascular lacunae divided by delicate fibrous septa.",
+      "prototype_vector": [
+        0.52,
+        0.5,
+        0.53,
+        0.51,
+        0.88,
+        0.25,
+        0.79,
+        0.42
+      ]
+    },
+    "Vascular_Tumors": {
+      "label_idx": 20,
+      "raw_name": "Vascular Tumors",
+      "canonical_id": "Vascular_Tumors",
+      "display_name": "Vascular Tumors & Hemangiomas (VASC)",
+      "triage_tier": "RARE",
+      "pigment_topology": "Red-Purple Lacunae Cluster + Fibrous Septa",
+      "explanation": "Confluent round or oval red, purple, or blue-black vascular lacunae divided by delicate fibrous septa.",
+      "prototype_vector": [
+        0.52,
+        0.5,
+        0.53,
+        0.51,
+        0.88,
+        0.25,
+        0.79,
+        0.42
+      ]
+    },
+    "Vasculitis Photos": {
+      "label_idx": 21,
+      "raw_name": "Vasculitis Photos",
+      "canonical_id": "Vasculitis",
+      "display_name": "Cutaneous Leukocytoclastic Vasculitis",
+      "triage_tier": "RARE",
+      "pigment_topology": "Palpable Non-Blanching Purpura + Hemorrhagic Micro-Dots",
+      "explanation": "Non-blanching palpable erythematous-purpuric macules and papules coalescing symmetrically on dependent lower extremities.",
+      "prototype_vector": [
+        0.65,
+        0.62,
+        0.66,
+        0.63,
+        0.84,
+        0.3,
+        0.82,
+        0.68
+      ]
+    },
+    "Vasculitis": {
+      "label_idx": 21,
+      "raw_name": "Vasculitis Photos",
+      "canonical_id": "Vasculitis",
+      "display_name": "Cutaneous Leukocytoclastic Vasculitis",
+      "triage_tier": "RARE",
+      "pigment_topology": "Palpable Non-Blanching Purpura + Hemorrhagic Micro-Dots",
+      "explanation": "Non-blanching palpable erythematous-purpuric macules and papules coalescing symmetrically on dependent lower extremities.",
+      "prototype_vector": [
+        0.65,
+        0.62,
+        0.66,
+        0.63,
+        0.84,
+        0.3,
+        0.82,
+        0.68
+      ]
+    },
+    "Warts Molluscum and other Viral Infections": {
+      "label_idx": 22,
+      "raw_name": "Warts Molluscum and other Viral Infections",
+      "canonical_id": "Warts_Viral_Infections",
+      "display_name": "Warts (Verruca), Molluscum & Viral Infections",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Verrucous Papillomatosis + Thrombosed Capillary Loops",
+      "explanation": "Hyperkeratotic exophytic papules containing characteristic pinpoint black dots (thrombosed capillary loops) or umbilicated pearly papules.",
+      "prototype_vector": [
+        0.38,
+        0.36,
+        0.39,
+        0.37,
+        0.35,
+        0.55,
+        0.8,
+        0.48
+      ]
+    },
+    "Warts_Viral_Infections": {
+      "label_idx": 22,
+      "raw_name": "Warts Molluscum and other Viral Infections",
+      "canonical_id": "Warts_Viral_Infections",
+      "display_name": "Warts (Verruca), Molluscum & Viral Infections",
+      "triage_tier": "INFECTION",
+      "pigment_topology": "Verrucous Papillomatosis + Thrombosed Capillary Loops",
+      "explanation": "Hyperkeratotic exophytic papules containing characteristic pinpoint black dots (thrombosed capillary loops) or umbilicated pearly papules.",
+      "prototype_vector": [
+        0.38,
+        0.36,
+        0.39,
+        0.37,
+        0.35,
+        0.55,
+        0.8,
+        0.48
+      ]
+    }
+  }
+}
